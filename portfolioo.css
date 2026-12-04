@@ -115,7 +115,32 @@ body {
     height: 380px;
     object-fit: cover;
     border-radius: 15px;
-    
+    .hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 380px;
+    height: 500px;
+    object-fit: contain;
+    border-radius: 0;
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent 0%,
+        black 15%,
+        black 85%,
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to right,
+        transparent 0%,
+        black 15%,
+        black 85%,
+        transparent 100%
+    );
 }
 
 /* COMMON SECTIONS */
