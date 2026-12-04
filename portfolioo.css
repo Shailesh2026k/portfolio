@@ -7,11 +7,10 @@
 }
 
 body {
-    background: linear-gradient(
-        120deg,
-        #000000 0%,
-        #242424 50%,
-        #444444 100%
+    background: #161819;
+    color: white;
+    font-family: Arial, sans-serif;
+}
     );
     color: white;
     font-family: Arial, sans-serif;
