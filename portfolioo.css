@@ -39,7 +39,8 @@ body {
     justify-content: space-between;
     align-items: center;
     padding: 25px 8%;
-    background: #111;
+    background: #000000;
+}
 }
 
 .navbar h2 {
