@@ -507,3 +507,12 @@ body::before {
         transform: translateX(0) scale(1);
     }
 }
+/* STAGGERED HERO ANIMATION */
+
+.hero-text {
+    animation-delay: 0.2s;
+}
+
+.hero-image {
+    animation-delay: 0.5s;
+}
