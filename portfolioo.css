@@ -292,7 +292,8 @@ section {
 section.show {
     opacity: 1;
     transform: translateY(0);
-}@media (max-width: 600px) {
+}
+@media (max-width: 600px) {
     .navbar {
     padding: 12px 4%;
     flex-direction: row;
@@ -312,11 +313,22 @@ section.show {
     font-size: 12px;
 }
 
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        padding: 40px 15px;
-    }
+   .hero {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 15px;
+    gap: 25px;
+}
+
+.hero-text {
+    max-width: 100%;
+}
+
+.hero-image {
+    width: 100%;
+}
 
     .hero img {
         width: 80%;
