@@ -294,10 +294,23 @@ section.show {
     transform: translateY(0);
 }@media (max-width: 600px) {
     .navbar {
-        padding: 15px;
-        flex-direction: column;
-        gap: 15px;
-    }
+    padding: 12px 4%;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.navbar h2 {
+    font-size: 20px;
+}
+
+.navbar ul {
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    font-size: 12px;
+}
 
     .hero {
         flex-direction: column;
