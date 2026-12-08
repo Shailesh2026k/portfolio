@@ -475,3 +475,19 @@ body::before {
         transform: translate(50vw, 40vh);
     }
 }
+/* CINEMATIC HERO TEXT ANIMATION */
+
+.hero-text {
+    animation: cinematicText 1.2s ease-out both;
+}
+
+@keyframes cinematicText {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
