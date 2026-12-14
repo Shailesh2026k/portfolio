@@ -94,8 +94,8 @@ body {
 }
 
 .hero-name h1 {
-    color: #ff3030;
-    font-size: clamp(26px, 3.2vw, 52px);
+    color: #ff3030 !important;
+    font-size: clamp(30px, 3.5vw, 55px);
     font-weight: 800;
     letter-spacing: 3px;
     line-height: 1.25;
@@ -103,15 +103,14 @@ body {
 }
 
 .hero-slogan h2 {
-    color: #398cff;
-    font-size: clamp(25px, 3vw, 45px);
-    font-weight: 800;
-    letter-spacing: 2px;
+    color: #398cff !important;
+    font-size: clamp(35px, 4.5vw, 65px);
+    font-weight: 900;
+    letter-spacing: 3px;
     line-height: 1.3;
     margin: 0;
     text-align: right;
 }
-
 .hero-image {
     flex: 1;
     display: flex;
