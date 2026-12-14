@@ -414,13 +414,6 @@ button:hover {
     transform: translateY(-3px);
     box-shadow: 0 0 15px rgba(255, 48, 48, 0.5);
 }
-/* RED GLOW EFFECT */
-
-.hero-image img {
-    filter: drop-shadow(0 0 15px rgba(255, 48, 48, 0.15));
-    transition: filter 0.4s ease;
-}
-
 
 
 h1 span {
