@@ -534,8 +534,22 @@ body::before {
 .close-btn {
     position: absolute;
     top: 20px;
-    right: 30px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     color: white;
-    font-size: 40px;
+    background: #ff3030;
+    border-radius: 50%;
+    font-size: 30px;
+    line-height: 1;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    background: #cc0000;
+    transform: rotate(90deg);
 }
