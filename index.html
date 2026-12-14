@@ -58,10 +58,15 @@
         <h2>My <span>Gallery</span></h2>
 
         <div class="gallery-container">
-            <img src="photo1..jpeg" alt="Gallery photo 1">
-            <img src="photo2..jpg" alt="Gallery photo 2">
-            <img src="photo3..jpg" alt="Gallery photo 3">
-        </div>
+    <img src="photo1..jpeg" alt="Gallery photo 1" onclick="openLightbox(this)">
+    <img src="photo2..jpg" alt="Gallery photo 2" onclick="openLightbox(this)">
+    <img src="photo3..jpg" alt="Gallery photo 3" onclick="openLightbox(this)">
+</div>
+
+<div id="lightbox" onclick="closeLightbox()">
+    <span class="close-btn">&times;</span>
+    <img id="lightbox-img" src="" alt="Full size gallery photo">
+</div>
     </section>
 
     <section class="projects" id="projects">
