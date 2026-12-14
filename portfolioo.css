@@ -122,7 +122,13 @@ body {
     width: min(100%, 380px);
     height: 500px;
     object-fit: contain;
-    border-radius: 0;
+    border: none;
+    box-shadow: none;
+    filter: none;
+    outline: none;
+    transition: none;
+    -webkit-mask-image: none;
+    mask-image: none;
 }
     mask-image: radial-gradient(
         ellipse at center,
